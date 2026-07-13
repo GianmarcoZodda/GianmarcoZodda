@@ -165,31 +165,28 @@ Currently building new Data Engineering and Analytics Engineering projects invol
 
 ## 🤝 Connect With Me
 
-<p align="center">
+<div align="center">
 
 <a href="https://www.linkedin.com/in/gianmarcozodda/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Gianmarco_Zodda-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-
-    
+&nbsp;&nbsp;&nbsp;
 
 <a href="https://github.com/GianmarcoZodda" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+&nbsp;&nbsp;&nbsp;
 
-    
-
-<a href="mailto:zoddagj@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:zoddagj@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-
-    
+&nbsp;&nbsp;&nbsp;
 
 <a href="https://upbeat-ant-26e.notion.site/Portfolio-273d9dd69b8d80a28d47cece881be7cb" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-Visit-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-FF7139?style=for-the-badge&logo=notion&logoColor=white"/>
 </a>
 
-</p>
+</div>
 
 ---
 
